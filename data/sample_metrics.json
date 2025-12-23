@@ -1,0 +1,6 @@
+[
+  {"date_id": "2024-12-01", "country": "GB", "avg_temp_c": 8.2, "avg_humidity": 75.1, "records": 120},
+  {"date_id": "2024-12-01", "country": "US", "avg_temp_c": 12.3, "avg_humidity": 68.4, "records": 150},
+  {"date_id": "2024-12-02", "country": "GB", "avg_temp_c": 7.5, "avg_humidity": 77.0, "records": 118},
+  {"date_id": "2024-12-02", "country": "US", "avg_temp_c": 11.9, "avg_humidity": 69.2, "records": 148}
+]

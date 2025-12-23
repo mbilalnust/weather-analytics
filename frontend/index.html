@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather Analytics</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <main>
+    <h1>Weather Analytics</h1>
+    <section id="controls">
+      <label for="country">Country:</label>
+      <input id="country" placeholder="GB" />
+      <button id="load">Load</button>
+    </section>
+    <section id="cards">
+      <div class="card"><div class="label">Avg Temp (°C)</div><div id="avg-temp" class="value">-</div></div>
+      <div class="card"><div class="label">Avg Humidity (%)</div><div id="avg-humidity" class="value">-</div></div>
+      <div class="card"><div class="label">Records</div><div id="records" class="value">-</div></div>
+    </section>
+    <section>
+      <canvas id="chart" height="120"></canvas>
+    </section>
+    <section>
+      <pre id="json"></pre>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
