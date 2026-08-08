@@ -2,5 +2,19 @@ __pycache__/
 *.py[cod]
 .venv
 .env
+.env.*
+!.env.example
 node_modules/
 frontend/dist/
+
+# Credentials — never commit these
+*.pem
+*.p12
+*.pfx
+*.key
+credentials
+.netrc
+.aws/
+serviceAccount*.json
+secrets.yaml
+secrets.yml
